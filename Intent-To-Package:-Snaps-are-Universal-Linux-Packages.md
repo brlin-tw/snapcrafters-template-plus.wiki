@@ -1,6 +1,6 @@
-Dear maintainer(s), I've been trying to package [Project] as a Snap package and would like to share the progress.  Currently, I'm following the [Snapcrafters](https://forum.snapcraft.io/t/join-snapcrafters/1325) instructions and [have built a working snap on the Snap Store](https://snapcraft.io/_snap_name_).
+Dear maintainer(s), 
 
-[Snaps are universal Linux packages](https://snapcraft.io) that can be installed on multiple GNU+Linux distributions with ease.  This package is currently available in i386, amd64, armhf and arm64 architectures, you may try it by running the following commands after [installing snapd](https://docs.snapcraft.io/core/install):
+[Snaps are universal Linux packages](https://snapcraft.io) that can be installed on multiple GNU+Linux distributions with ease.  I've been following the [Snapcrafters](https://forum.snapcraft.io/t/join-snapcrafters/1325) instructions and [have built a working snap on the Snap Store](https://snapcraft.io/_snap_name_), you may try it by running the following commands after [installing snapd](https://docs.snapcraft.io/core/install):
 
     # snap install _snap_name_
 
