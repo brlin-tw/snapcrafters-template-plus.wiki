@@ -2,7 +2,7 @@ Dear maintainer(s), I've been trying to package [Project] as a Snap package and 
 
 [Snaps are universal Linux packages](https://snapcraft.io) that can be installed on multiple GNU+Linux distributions with ease.  This package is currently available in i386, amd64, armhf and arm64 architectures, you may try it by running the following commands after [installing snapd](https://docs.snapcraft.io/core/install):
 
-    sudo snap install _snap_name_
+    # snap install _snap_name_
 
 You may want to check out the current packaging recipe at [link](url).  There's still lots of improvements can be done to the packaging and any help are appreciated.
 
