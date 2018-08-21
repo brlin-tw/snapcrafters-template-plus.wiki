@@ -4,8 +4,6 @@ Dear maintainer(s), I've been trying to package [Project] as a Snap package and 
 
     # snap install _snap_name_
 
-You may want to check out the current packaging recipe at [link](url).  There's still lots of improvements can be done to the packaging and any help are appreciated.
-
-I'm also looking forward to working with you to make the packaging work upstream (if you're interested).  You may want to check out the [documentation](https://forum.snapcraft.io/c/doc), registering an account on the [Snap Store](https://snapcraft.io/store), and [get in touch with us](https://forum.snapcraft.io) to transfer the work under your control.
+I'm also looking forward to working with you to make the packaging work upstream (if you're interested).  You may want to check out the current [packaging recipe](url), the [documentation](https://forum.snapcraft.io/c/doc), registering an account on the [Snap Store](https://snapcraft.io/store), and [get in touch with us](https://forum.snapcraft.io) to transfer the work under your control.
 
 Thanks for your time and attention.
