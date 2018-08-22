@@ -1,9 +1,9 @@
 ## Maintainence Links ##
-* [ ] [Snapcraft Forums]()
-* [ ] [PTT #Linux]()
-* [ ] [Ubuntu Forums]()
-* [ ] [Ubuntu 正體中文社團]()
-* [ ] [Ubuntu 正體中文站]()
+* [ ] [Snapcraft Forums](https://forum.snapcraft.io)
+* [ ] [PTT #Linux](http://term.ptt.cc)
+* [ ] [Ubuntu Forums](https://ubuntuforums.org)
+* [ ] [Ubuntu 正體中文社團](https://www.facebook.com/groups/ubuntu.zh.hant)
+* [ ] [Ubuntu 正體中文站](https://www.ubuntu-tw.org)
 
 ## English ##
 After [time period of development] of development and testing, I am thrilled to announce that the unofficial packaging work of the [Project] has finally reached its end.
