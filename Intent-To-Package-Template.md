@@ -5,6 +5,6 @@ Dear maintainer(s),
 
     # snap install _snap_name_
 
-I'm also looking forward to working with you to make the packaging work upstream (if you're interested).  You may want to check out the current [packaging recipe](url), the [documentation](https://forum.snapcraft.io/c/doc), registering an account on the [Snap Store](https://snapcraft.io/store), and [get in touch with us](https://forum.snapcraft.io) to transfer the work under your control.
+I'm also looking forward to working with you to make the packaging work upstream (if you're interested).  You may want to check out the current [packaging recipe](url), the [documentation](https://forum.snapcraft.io/c/doc), registering a developer account on the [Snap Store](https://snapcraft.io/store), and [get in touch with us](https://forum.snapcraft.io) to transfer the work under your control.
 
 Thanks for your time and attention.
