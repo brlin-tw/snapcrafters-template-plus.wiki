@@ -2,7 +2,7 @@
 Dear @reviewers, I would like to request classic confinement for my snap _snap_name_ (<_snapcraft_io_snap_url_>) according to the [Process for reviewing classic confinement snaps](https://forum.snapcraft.io/t/process-for-reviewing-classic-confinement-snaps/1460).
 
 ## Reasoning
-### Reasoning Heading
-Reasoning context
+### Requires \<Something can't be done with classic confinement\>
+For \<Usage\>
 
 Thanks in advance!
