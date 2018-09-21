@@ -4,4 +4,6 @@ I would like to request the ownership transfer of my _snap_name_ snap to _upstre
 
 ## Transfer to the Snapcrafters Organization
 ### Please Transfer _snap_name_ to the Snapcrafters
-I would like to request the ownership transfer of my _snap_name_ snap to the Snapcrafters.  [Reasoning if any]
+Dear Snapcrafters admins(@Ads20000, @diddledan, @evandandrea, @flexiondotorg, @javacruft, @om26er, and @popey), 
+
+I would like to request an ownership transfer of my _snap_name_ snap to Snapcrafters.  [Reasoning if any]
