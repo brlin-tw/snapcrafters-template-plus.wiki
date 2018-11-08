@@ -9,4 +9,4 @@ I would like to announce a call of testing for the (_version_ version of the) _s
 * Do you notice any problems during running the application?
 
 ## How to Contribute
-Here's the source repository of the snap: _snap_source_repo_url
+Here's the source repository of the snap: _snap_source_repo_url_
