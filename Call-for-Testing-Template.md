@@ -1,4 +1,4 @@
-I would like to announce a call of testing for the _snap_name_ snap.  _app_name_ is _app_description_.
+I would like to announce a call of testing for the (_version_ version of the) _snap_name_ snap.  _app_name_ is _app_description_.
 
 ## How to Install
 (Paste the "Installation" section's content here)
