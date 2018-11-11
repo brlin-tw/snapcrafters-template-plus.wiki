@@ -12,7 +12,7 @@ After [time period of development] of development and testing, I am thrilled to 
 
 [Project] is a [Project Summary] developed by [Lead Developer] et. al., [insert introduction here].
 
-[Motivation of snapping the application].  [Additional information about the snap].
+[The motivation for snapping the application].  [Additional information about the snap].
 
 [Info about the upstreaming process].
 
