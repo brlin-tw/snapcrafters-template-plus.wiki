@@ -1,3 +1,9 @@
+## Note
+This template should only be used when you already have a runnable devmode snap packaging.
+
+## References
+* [Add snapcraft support by popey · Pull Request #361 · sharkdp/fd](https://github.com/sharkdp/fd/pull/361)
+
 ## Intent To Package: Snaps are Universal Linux Packages
 Dear maintainer(s), 
 
