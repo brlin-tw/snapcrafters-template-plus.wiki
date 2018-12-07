@@ -6,7 +6,9 @@
 * [ ] [Ubuntu 正體中文站](https://www.ubuntu-tw.org)
 
 ## English ##
-After days of development and testing, I am thrilled to announce that the unofficial packaging work of the GNU nano Text Editor has finally reached its end.
+![Screenshot of the Snapped Application](https://cdn.staticaly.com/gh/Lin-Buo-Ren/nano-snap/24def40f/snap/local/screenshots/main-interface.png "Screenshot of the Snapped Application")
+
+After days of development and testing, I am thrilled to announce that the unofficial packaging work of the GNU nano Text Editor has finally reached its release point.
 
 <https://snapcraft.io/nano>
 
