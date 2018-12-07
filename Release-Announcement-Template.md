@@ -50,7 +50,7 @@ or create a new topic under `snap` category in the Snapcraft Forums
 
 https://snapcraft.io/nano
 
-[Project]是一個由[Lead Developer]等人所開發的[Project Summary]，[insert introduction here]。
+GNU nano是一個由[Lead Developer]等人所開發的[Project Summary]，[insert introduction here]。
 
 [Motivation of snapping the application]。[Additional information about the snap]。
 
