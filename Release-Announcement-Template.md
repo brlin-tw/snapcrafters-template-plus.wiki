@@ -1,43 +1,41 @@
 ## Maintainence Links ##
-* [x] [Snapcraft Forums](https://forum.snapcraft.io/t/the-unofficial-nano-text-editor/8872)
+* [ ] [Snapcraft Forums](https://forum.snapcraft.io)
 * [ ] [PTT #Linux](http://term.ptt.cc)
 * [ ] [Ubuntu Forums](https://ubuntuforums.org)
 * [ ] [Ubuntu 正體中文社團](https://www.facebook.com/groups/ubuntu.zh.hant)
 * [ ] [Ubuntu 正體中文站](https://www.ubuntu-tw.org)
 
 ## English ##
-![Screenshot of the Snapped Application](https://cdn.staticaly.com/gh/Lin-Buo-Ren/nano-snap/24def40f/snap/local/screenshots/main-interface.png "Screenshot of the Snapped Application")
+After [time period of development] of development and testing, I am thrilled to announce that the unofficial packaging work of the [Project] has finally reached its end.
 
-After days of development and testing, I am thrilled to announce that the unofficial packaging work of the GNU nano Text Editor has finally reached its release point.
+<https://snapcraft.io/_snap_name_>
 
-<https://snapcraft.io/nano>
+[Project] is a [Project Summary] developed by [Lead Developer] et. al., [insert introduction here].
 
-GNU nano is a small, friendly text editor inspired by Pico developed by Chris Allegretta et. al., it is a ncurses-based editor that features a GUI-like interface with feature toggles and a file browser, support for interactive search and replace (with regular expression), syntax highlighting with automatic file type detection, full internationalization, and more.
+[The motivation for snapping the application].  [Additional information about the snap].
 
-The main motivation of snapping GNU nano is that I'm a major fan of it and that it has a relatively fast release schedule(Ubuntu 16.04 ships 2.5.3, while it is already 3.2 now).  This snap features proper I18N and file auto-detection support, and a workaround to work with your personal nanorc file.
-
-I have contacted the upstream and acknowledged that they are currently unwilling to maintain the snap, we are currently working closely to make this snap as fresh and original as it can be.  Enjoy!
+[Info about the upstreaming process].
 
 ### How to Install ###
 ```
 # Install Snap #
-sudo snap install nano
+sudo snap install _snap_name_
 
 # Connect the Snap to Optional Interfaces #
-## removable-media: For accessing files under `/media/*`, `/mnt/*` and `/run/media/*`
-sudo snap connect nano:removable-media
+## removable-media: For accessing files under `/media/*` and `/run/media/*`
+sudo snap connect _snap_name_:removable-media
 
 ```
 
 ### Related Links ###
 * Packaging recipe source code  
-  <https://github.com/Lin-Buo-Ren/nano-snap>
+  <https://github.com/_repo_owner_id_/_repo_id_>
 * Upstream project  
-  <http://nano-editor.org>
+  <https://example.com/upstream-project-url>
 
 ### Support ###
 Please refer our project's issue tracker  
-<https://github.com/Lin-Buo-Ren/nano-snap/issues>
+<https://github.com/_repo_owner_id_/_repo_id_/issues>
 
 or create a new topic under `snap` category in the Snapcraft Forums  
 <https://forum.snapcraft.io>
@@ -46,11 +44,11 @@ or create a new topic under `snap` category in the Snapcraft Forums
 <https://forum.snapcraft.io/t/join-snapcrafters/1325>
 
 ## Taiwanese Chinese ##
-經過數週的開發與測試，我很高興地宣佈 GNU nano 純文字文件編輯器的非官方Snap軟體包的打包工作已經告一段落。
+經過數週的開發與測試，我很高興地宣佈[Project]的非官方Snap軟體包的打包工作已經告一段落。
 
-https://snapcraft.io/nano
+https://snapcraft.io/_snap_name_
 
-GNU nano是一個由[Lead Developer]等人所開發的[Project Summary]，[insert introduction here]。
+[Project]是一個由[Lead Developer]等人所開發的[Project Summary]，[insert introduction here]。
 
 [Motivation of snapping the application]。[Additional information about the snap]。
 
