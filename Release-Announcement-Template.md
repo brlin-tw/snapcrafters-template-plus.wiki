@@ -37,7 +37,7 @@ sudo snap connect _snap_name_:removable-media
 Please refer our project's issue tracker  
 <https://github.com/_repo_owner_id_/_repo_id_/issues>
 
-or create a new topic under `snap` category in the Snapcraft Forums  
+or create a new topic under the `snap` category in the Snapcraft Forums  
 <https://forum.snapcraft.io>
 
 ### Join Snapcrafters ###
