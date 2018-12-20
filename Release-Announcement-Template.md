@@ -6,7 +6,7 @@
 * [ ] [Ubuntu 正體中文站](https://www.ubuntu-tw.org)
 
 ## English ##
-After [time period of development] of development and testing, I am thrilled to announce that the unofficial packaging work of the [Project] has finally reached its end.
+After [time period of development] of development and testing, I am thrilled to announce that the unofficial packaging work of the [Project] has finally reached the release point.
 
 <https://snapcraft.io/_snap_name_>
 
