@@ -1,4 +1,6 @@
-Dear @reviewers, I would like to request interface auto-connection for https://snapcraft.io/_snap_id_ .
+## Interface auto-connect request for the _snap_id_ snap
+
+Dear @reviewers, I would like to request the following interface auto-connect for https://snapcraft.io/_snap_id_ .
 
 | Interface Name | Reasoning |
 | :-: | :-: |
