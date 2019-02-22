@@ -1,4 +1,4 @@
-## Maintainence Links ##
+## Maintainance Links ##
 * [ ] [Snapcraft Forums](https://forum.snapcraft.io)
 * [ ] [PTT #Linux](http://term.ptt.cc)
 * [ ] [Ubuntu Forums](https://ubuntuforums.org)
