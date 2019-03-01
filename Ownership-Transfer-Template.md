@@ -1,6 +1,6 @@
 ## Transfer to Upstream
 ### Please transfer _snap_name_ to _upstream_user_id_
-I would like to request the ownership transfer of my _snap_name_ snap to _upstream_user_id_.  [Reasoning]
+Dear @store guys, I would like to request the ownership transfer of my _snap_name_ snap to _upstream_user_id_ (snap account ID: _snap_account_id_).  [Reasoning]
 
 ## Transfer to the Snapcrafters Organization
 ### Please transfer _snap_name_ to snapcrafters
