@@ -4,7 +4,7 @@ This template should only be used when you already have a runnable devmode snap 
 ## References
 * [Add snapcraft support by popey · Pull Request #361 · sharkdp/fd](https://github.com/sharkdp/fd/pull/361)
 
-## Intent To Package: Snaps are Universal Linux Packages
+## Intent to package: Snaps are universal Linux packages
 Dear maintainer(s), 
 
 [Snaps are universal Linux packages](https://snapcraft.io) that can be installed and run on many GNU+Linux distributions with ease.  I've been following the [Snapcrafters](https://forum.snapcraft.io/t/join-snapcrafters/1325) instructions and [have built a working snap on the Snap Store](https://snapcraft.io/_snap_name_), you may try it by running the following commands after [installing snapd](https://docs.snapcraft.io/installing-snapd/6735):
