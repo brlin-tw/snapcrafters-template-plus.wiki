@@ -1,3 +1,8 @@
+## Maintenance
+* [The Snapcraft Forum](https://forum.snapcraft.io)
+* [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu)
+
+## Call for testing: _application_name_
 I would like to announce a call of testing for the (_version_ version of the) _snap_name_ snap.  _app_name_ is _app_description_.
 
 ![Screenshot, use Staticaly service to host one]()
