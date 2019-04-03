@@ -1,4 +1,4 @@
-# Requesting Default Aliases for `_snap_name_`
+# Requesting default aliases for `_snap_name_`
 Dear @reviewers, I would like to request default aliases for the [`_snap_name_`](https://snapcraft.io/_snap_name_) snap.
 
 | Snap Run Command | Requested Alias |
