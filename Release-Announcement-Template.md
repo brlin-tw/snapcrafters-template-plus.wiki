@@ -6,7 +6,7 @@
 * [ ] [Ubuntu 正體中文站](https://www.ubuntu-tw.org)
 
 ## English ##
-After [time period of development] of development and testing, I am thrilled to announce that the unofficial packaging work of the [Project] has finally reached the release point.
+After [time period of development] of development and testing, I am thrilled to announce that the unofficial packaging work of the [Project] has finally reached a new milestone.
 
 <https://snapcraft.io/_snap_name_>
 
@@ -44,7 +44,7 @@ or create a new topic under the `snap` category in the Snapcraft Forums
 <https://forum.snapcraft.io/t/join-snapcrafters/1325>
 
 ## Taiwanese Chinese ##
-經過數週的開發與測試，我很高興地宣佈[Project]的非官方Snap軟體包的打包工作已經告一段落。
+經過數週的開發與測試，我很高興地宣佈[Project]的非官方Snap軟體包的打包工作已經邁向一個新的里程碑。
 
 https://snapcraft.io/_snap_name_
 
