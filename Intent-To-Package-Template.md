@@ -1,5 +1,5 @@
 ## Note
-This template should only be used when you already have a runnable devmode snap packaging.
+This template should only be used when you already have a runnable devmode snap ready for the upstream to testrun.
 
 ## References
 * [Add snapcraft support by popey · Pull Request #361 · sharkdp/fd](https://github.com/sharkdp/fd/pull/361)
